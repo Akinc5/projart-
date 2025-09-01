@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1",
+    "type": "project",
+    "title": "pvault",
+    "description": "A CLI tool for securely storing API keys in password-protected files.",
+    "date": "2025-09-01",
+    "content": "# pvault\n\nA secure CLI tool for managing API keys and secrets by storing them in password-protected files within your repository.\n\n## Key Features\n\n- **Secure Vault Creation**: Create new vaults with a simple command (e.g., `pvault create <name>`).\n- **Vault Management CLI**: Supports operations like:\n  - `set <key> <value>` — store a new secret\n  - `get <key>` — retrieve a secret\n  - `unset <key>` — remove a secret\n  - `dump` — display all stored secrets\n  - `exit` — close the vault session\n- **Programmatic Interface**: Use in Node.js via:\n  ```js\n  var pvault = require('pvault');\n  var Vault = pvault(process.cwd());\n  var apiKeys = new Vault('apiKeys', process.env.PVAULT_PASSWORD);\n  apiKeys.get('github');\n  ```\n\n## Why Use pvault?\nSecurely store API keys alongside your code—ideal for managing secrets in development without leaking sensitive information.\n\n## More Info & Usage\nCheck out the full documentation and source on GitHub:\n\nhttps://github.com/Akinc5/pvault"
+  },
+
+  {
+  "id": "2",
+  "type": "project",
+  "title": "paitent_vault",
+  "description": "Brief one-sentence description of the project",
+  "date": "2025-08-15",
+  "content": "# paitent_vault\n\nDetailed overview...\n\nGitHub: https://github.com/Akinc5/paitent_vault"
+},
+  {
+    "id": "safecity",
+    "title": "SafeCity",
+    "description": "A modern Flutter-based budget tracking app with Firebase backend to manage income, expenses, and monthly summaries.",
+    "date": "2025-09-01",
+    "content": "SafeCity is a web-based platform focused on improving urban safety through real-time crime visualization and analysis. It leverages interactive maps, district-wise breakdowns, and data-driven heatmaps to highlight crime trends. The project aims to empower communities and policymakers by making crime data more accessible, visual, and actionable. Built with modern web technologies, SafeCity emphasizes user-friendly design and insightful analytics.\n\n🔗 GitHub Repository: [SafeCity](https://github.com/Akinc5/safecity)"
+  },
+  {
+    "id": "budtrack",
+    "title": "BudTrack",
+    "description": "An interactive web application that visualizes district-wise crime data using maps, markers, and heatmaps for better urban safety insights.",
+    "date": "2025-09-01",
+    "content": "BudTrack is a personal finance tracking application that helps users manage their income, expenses, and budgets with ease. The project provides features like categorized expense tracking, monthly summaries, and intuitive visualizations to promote financial awareness. Designed with simplicity and usability in mind, BudTrack enables users to stay on top of their spending habits while maintaining a clean and modern UI.\n\n🔗 GitHub Repository: [BudTrack](https://github.com/Akinc5/budtrack)"
+  },
+  {
+    "id": "1",
+    "type": "project",
+    "title": "protfolio",
+    "description": "A static personal portfolio website built with HTML, CSS, and JavaScript to showcase projects and about section.",
+    "date": "2025-09-01",
+    "content": "# protfolio\n\nA simple, static personal portfolio website that features sections like About Me, Projects, Landing Page, and Contact. Ideal for showcasing personal work and skills without any JavaScript framework dependencies.\n\n## Features\n\n- **Plain HTML/CSS/JS**: No frameworks—just clean, lightweight, and easy to customize.\n- **Multiple Sections**:\n  - `landingpage.html`: Eye-catching first impression\n  - `aboutme.html`: Personal info and background\n  - `projects.html`: Portfolio showcase\n- **Minimal JavaScript** for interactivity via `script.js`\n- **Custom Styling** through `prot.css`, ensuring aesthetics and responsiveness\n- **Images** support (e.g., `IMG_0431.JPG`) for a personalized look\n\n## Why Use It?\nPerfect as a starter portfolio—quick to deploy, easy to understand, and fully customizable for personal branding.\n\n🔗 GitHub Repository: [protfolio](https://github.com/Akinc5/protfolio)"
+  }
+]
